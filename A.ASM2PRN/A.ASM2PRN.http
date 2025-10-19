@@ -1,0 +1,6 @@
+@A.ASM2PRN_HostAddress = http://localhost:5034
+
+GET {{A.ASM2PRN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
